@@ -1,0 +1,75 @@
+{
+  "title": "李大霄投资战略（第三版）",
+  "author": "李大霄",
+  "publisher": "经济日报出版社",
+  "edition_date": "2025-01",
+  "print_date": "2025-02",
+  "isbn": "978-7-5196-1387-7",
+  "pages": 259,
+  "original_sha256": "0626a463b300cffdd707e5d0d5734c659e5db7a07af2318226930d49b31196dc",
+  "visual_pdf_sha256": "157911584ab7a2234846adcce8103b65402a490ac98bec097c4cd1b8e1d67b80",
+  "corpus_sha256": "89cd9805952be2312f5706facbdf7961133c9cc57a862f2cf717b95d65d92496",
+  "source_note": "用户上传扫描本；source.pdf为逐页压缩影像副本。2026-11-15逐页核对259页左右页脚，默认引用实际印刷页码；未印页码保留为空，禁止偏移补号。OCR正文未经全量校对。",
+  "history_end": "目录标示第五部分含2007—2024年观点，不能视作当前市场事实。",
+  "ocr_low_confidence_pages": [
+    24,
+    54,
+    56,
+    72,
+    92,
+    94,
+    114,
+    116,
+    128
+  ],
+  "visually_confirmed_blank_pages": [
+    24,
+    54,
+    56,
+    72,
+    92,
+    94,
+    114,
+    116
+  ],
+  "chart_pages_requiring_visual_read": [
+    128
+  ],
+  "visual_checks_note": "已抽查版权、目录、正文25/144/243及全部低置信页；不是全书逐字校对。",
+  "pagination": {
+    "default": "printed_footer",
+    "verified_date": "2026-11-15",
+    "numbered_pages": 238,
+    "unnumbered_pdf_pages": [
+      1,
+      2,
+      3,
+      4,
+      23,
+      24,
+      54,
+      55,
+      56,
+      71,
+      72,
+      92,
+      93,
+      94,
+      114,
+      115,
+      116,
+      117,
+      165,
+      258,
+      259
+    ],
+    "groups": [
+      "自序（第三版）",
+      "导读（第三版）",
+      "投资如做人：品德与技术并重",
+      "目录",
+      "正文"
+    ],
+    "note": "前置各节重启编号；组名+印刷页码为唯一定位键；PDF页序仅辅助定位。"
+  }
+}
