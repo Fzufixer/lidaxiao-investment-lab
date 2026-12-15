@@ -14,9 +14,13 @@ Use an agent to study the third edition of Li Daxiao’s *Investment Strategy* (
 | Assess relevance today | Extract principles from the book and weigh supporting and opposing evidence using dated primary sources |
 | Model scenarios and review decisions | Estimate leverage, drawdowns, and turnover costs, and keep an append-only personal decision journal outside the repository |
 
+## Daily livestream notes
+
+Set LIDAXIAO_COLUMN_URL to your private WorkBuddy column link. Run `python scripts/live.py --latest` for the most recent published transcripts or omit the flag for today in Shanghai. Use `--days 7 --list` for the weekly index. Python 3.9+ with no extra dependencies. The agent summarizes community transcripts on demand using [these rules](references/live.md). Index-only results cannot support a full recap. Never publish the share link or transcripts.
+
 ## Quick start
 
-Clone the private repository and open [SKILL.md](SKILL.md) in a Codex session for the repository. For example, ask “Follow SKILL.md to find the book’s advice on trading less often. Cite the printed pages and explain when the advice applies.”
+Run `python build.py` at the repository root and extract `dist/lidaxiao-investment-lab.zip`. The root ZIP is the legacy base archive. In the extracted folder, open [SKILL.md](SKILL.md) in a Codex session for the repository. For example, ask “Follow SKILL.md to find the book’s advice on trading less often. Cite the printed pages and explain when the advice applies.”
 
 You can also run the following commands from the repository root. Search, calculations, and integrity checks use the Python 3 standard library. Rendering scanned pages requires PyMuPDF.
 

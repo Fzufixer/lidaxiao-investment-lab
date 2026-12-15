@@ -14,9 +14,30 @@
 | 检查当下适用性 | 提取书中原则，并用有日期的一手资料检验支持与反对证据 |
 | 测算与复盘 | 测算杠杆、回撤和换手成本，在仓库外追加个人决策日志 |
 
+## 每日直播与安装
+
+可直接问「整理李大霄最新直播，标出关键段落」「近七天对港股的观点变了吗」「把直播观点和书里的原则对照」。日报按需运行，未配置后台定时推送。
+
+**安装新版** 请下载整个仓库，在根目录运行以下命令。根目录同名 ZIP 是旧版基础包，构建时自动合并新版功能。完整查书功能请在解压后的目录使用。
+
+```bash
+python build.py
+python -m zipfile -e dist/lidaxiao-investment-lab.zip dist/lidaxiao-investment-lab
+```
+
+只读直播也可直接在仓库运行。将「大霄老师直播文字稿」专栏的完整分享链接存入用户目录下的 `~/.config/lidaxiao-investment-lab/column.url`，或设置环境变量 `LIDAXIAO_COLUMN_URL`。请勿提交分享链接或正文。Python 3.9+，无需额外依赖。
+
+```bash
+python scripts/live.py --latest --days 7 --list
+python scripts/live.py --latest
+python scripts/live.py --date 2026-12-14
+```
+
+脚本获取结构化文字稿，由 Agent 按[直播研读规则](references/live.md)整理。群友稿件可能有误，列表快照可能滞后。仅有目录摘要时会明确标识。
+
 ## 快速开始
 
-克隆私有仓库后，在 Codex 的仓库会话中打开 [SKILL.md](SKILL.md)，例如输入「按 SKILL.md 查找书中有关降低交易频率的观点，给出印刷页码和适用条件」。
+构建并解压新版安装包后，在 Codex 的仓库会话中打开 [SKILL.md](SKILL.md)，例如输入「按 SKILL.md 查找书中有关降低交易频率的观点，给出印刷页码和适用条件」。
 
 也可以在仓库根目录直接运行以下命令。检索、测算和校验只使用 Python 3 标准库。渲染扫描页需要 PyMuPDF。
 

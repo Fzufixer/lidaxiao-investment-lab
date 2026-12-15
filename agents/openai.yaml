@@ -1,0 +1,13 @@
+interface:
+  display_name: 李大霄投资研读助手
+  short_description: 整理每日直播重点、追踪观点变化、按页查书与投资复盘
+  default_prompt: 使用 $lidaxiao-investment-lab 整理李大霄最新直播重点，附日期与段号，区分群友整理、书中观点和待核实信息。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
