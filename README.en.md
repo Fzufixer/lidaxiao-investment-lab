@@ -16,7 +16,7 @@ Use an agent to study the third edition of Li Daxiao’s *Investment Strategy* (
 
 ## Daily livestream notes
 
-Set LIDAXIAO_COLUMN_URL to your private WorkBuddy column link. Run `python scripts/live.py --latest` for the most recent published transcripts or omit the flag for today in Shanghai. Use `--days 7 --list` for the weekly index. Python 3.9+ with no extra dependencies. The agent summarizes community transcripts on demand using [these rules](references/live.md). Index-only results cannot support a full recap. Never publish the share link or transcripts.
+The [WorkBuddy column](https://qunyou.app.workbuddy.host/column.html?v=20261213214238&sharecode=Y5KPXFEVRP) is included. No configuration is required. Optionally override it with LIDAXIAO_COLUMN_URL. Run `python scripts/live.py --latest` for the most recent published transcripts or omit the flag for today in Shanghai. Use `--days 7 --list` for the weekly index. Python 3.9+ with no extra dependencies. The agent summarizes community transcripts on demand using [these rules](references/live.md). Index-only results cannot support a full recap. Keep personal overrides and full transcripts private.
 
 ## Quick start
 

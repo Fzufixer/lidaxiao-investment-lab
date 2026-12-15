@@ -20,7 +20,7 @@
 
 **[下载新版安装包](https://github.com/Fzufixer/lidaxiao-investment-lab/raw/refs/heads/main/lidaxiao-investment-lab.zip)**，解压后即可使用，无需构建。
 
-只读直播也可直接在仓库运行。将「大霄老师直播文字稿」专栏的完整分享链接存入用户目录下的 `~/.config/lidaxiao-investment-lab/column.url`，或设置环境变量 `LIDAXIAO_COLUMN_URL`。请勿提交分享链接或正文。Python 3.9+，无需额外依赖。
+已内置[大霄老师直播文字稿](https://qunyou.app.workbuddy.host/column.html?v=20261213214238&sharecode=Y5KPXFEVRP)，无需填写链接。可直接在仓库或解压后的目录运行，需 Python 3.9+ 和网络访问权限。可选用环境变量 `LIDAXIAO_COLUMN_URL` 或 `~/.config/lidaxiao-investment-lab/column.url` 覆盖默认链接。
 
 ```bash
 python scripts/live.py --latest --days 7 --list

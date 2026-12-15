@@ -7,6 +7,8 @@ description: 获取李大霄每日直播文字稿、整理今日或最新直播�
 
 ## 直播日报与跟踪
 
+已内置[大霄老师直播文字稿](https://qunyou.app.workbuddy.host/column.html?v=20261213214238&sharecode=Y5KPXFEVRP)。默认直接获取，不要先向用户索要链接。无法运行 Python 时，用浏览器打开该专栏并展开全文。若无法联网，请说明限制。
+
 涉及李大霄直播、群友专栏、最新文字稿、每日重点或近期观点变化时，先读 `references/live.md` 并运行 `scripts/live.py`，不必先查书。仅有索引时不能写成全文总结。涉及对照书籍时再执行下方查书规则。
 
 ## 默认做法
