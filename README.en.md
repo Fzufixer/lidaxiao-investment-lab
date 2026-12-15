@@ -20,9 +20,9 @@ Set LIDAXIAO_COLUMN_URL to your private WorkBuddy column link. Run `python scrip
 
 ## Quick start
 
-Run `python build.py` at the repository root and extract `dist/lidaxiao-investment-lab.zip`. The root ZIP is the legacy base archive. In the extracted folder, open [SKILL.md](SKILL.md) in a Codex session for the repository. For example, ask “Follow SKILL.md to find the book’s advice on trading less often. Cite the printed pages and explain when the advice applies.”
+[Download the ready-to-use ZIP](https://github.com/Fzufixer/lidaxiao-investment-lab/raw/refs/heads/main/lidaxiao-investment-lab.zip) and extract it. In the extracted folder, open [SKILL.md](SKILL.md) in a Codex session for the repository. For example, ask “Follow SKILL.md to find the book’s advice on trading less often. Cite the printed pages and explain when the advice applies.”
 
-You can also run the following commands from the repository root. Search, calculations, and integrity checks use the Python 3 standard library. Rendering scanned pages requires PyMuPDF.
+You can also run the following commands from the extracted folder. Search, calculations, and integrity checks use the Python 3 standard library. Rendering scanned pages requires PyMuPDF.
 
 ```bash
 python scripts/book.py search '为什么少交易' --top 6
@@ -39,6 +39,6 @@ Commands use printed page numbers by default. Include the section name when citi
 - [SKILL.md](SKILL.md) defines the agent workflow and evidence rules.
 - [scripts/](scripts/) contains search, calculation, journaling, and regression test tools.
 - [references/](references/) contains the book map, workflows, calculation assumptions, and source manifest.
-- [assets/](assets/) contains the scanned copy and page-level OCR for private study.
+- `assets/` contains the scanned copy and page-level OCR for private study.
 
-See the [calculations and journaling guide](references/calculations-and-journal.md) for example inputs and commands. The relevance of a historical view depends on the asset, time period, and evidence. Keep the scan and OCR within private access.
+See the `references/calculations-and-journal.md` inside the ZIP for example inputs and commands. The relevance of a historical view depends on the asset, time period, and evidence. Keep the scan and OCR within private access.

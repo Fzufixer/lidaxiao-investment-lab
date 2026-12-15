@@ -18,12 +18,7 @@
 
 可直接问「整理李大霄最新直播，标出关键段落」「近七天对港股的观点变了吗」「把直播观点和书里的原则对照」。日报按需运行，未配置后台定时推送。
 
-**安装新版** 请下载整个仓库，在根目录运行以下命令。根目录同名 ZIP 是旧版基础包，构建时自动合并新版功能。完整查书功能请在解压后的目录使用。
-
-```bash
-python build.py
-python -m zipfile -e dist/lidaxiao-investment-lab.zip dist/lidaxiao-investment-lab
-```
+**[下载新版安装包](https://github.com/Fzufixer/lidaxiao-investment-lab/raw/refs/heads/main/lidaxiao-investment-lab.zip)**，解压后即可使用，无需构建。
 
 只读直播也可直接在仓库运行。将「大霄老师直播文字稿」专栏的完整分享链接存入用户目录下的 `~/.config/lidaxiao-investment-lab/column.url`，或设置环境变量 `LIDAXIAO_COLUMN_URL`。请勿提交分享链接或正文。Python 3.9+，无需额外依赖。
 
@@ -37,9 +32,9 @@ python scripts/live.py --date 2026-12-14
 
 ## 快速开始
 
-构建并解压新版安装包后，在 Codex 的仓库会话中打开 [SKILL.md](SKILL.md)，例如输入「按 SKILL.md 查找书中有关降低交易频率的观点，给出印刷页码和适用条件」。
+解压新版安装包后，在 Codex 的仓库会话中打开 [SKILL.md](SKILL.md)，例如输入「按 SKILL.md 查找书中有关降低交易频率的观点，给出印刷页码和适用条件」。
 
-也可以在仓库根目录直接运行以下命令。检索、测算和校验只使用 Python 3 标准库。渲染扫描页需要 PyMuPDF。
+也可以在解压后的目录直接运行以下命令。检索、测算和校验只使用 Python 3 标准库。渲染扫描页需要 PyMuPDF。
 
 ```bash
 python scripts/book.py search '为什么少交易' --top 6
@@ -51,11 +46,11 @@ python scripts/book.py render 15 --out /tmp/lidaxiao-page-015.png
 
 默认页码是纸书上的印刷页码。引用前言或导读时加上分组名。按扫描顺序定位时使用 `--page-system pdf`。OCR 用于检索定位，逐字引文、数字和日期以扫描图像为准。
 
-## 项目文件
+## 安装包内的文件
 
 - [SKILL.md](SKILL.md) 提供 Agent 的工作流和证据规则。
 - [scripts/](scripts/) 包含检索、测算、日志与回归测试。
 - [references/](references/) 包含书籍导航、流程、计算口径和来源清单。
-- [assets/](assets/) 包含用于私下研读的扫描副本与逐页 OCR。
+- `assets/` 包含用于私下研读的扫描副本与逐页 OCR。
 
-查阅[测算与复盘说明](references/calculations-and-journal.md)可获取测算输入示例与日志命令。书内历史观点的适用性取决于当时的标的、时间和证据。扫描件及 OCR 供私下研读，请保留在私有访问范围内。
+查阅安装包内的 `references/calculations-and-journal.md`可获取测算输入示例与日志命令。书内历史观点的适用性取决于当时的标的、时间和证据。扫描件及 OCR 供私下研读，请保留在私有访问范围内。
