@@ -2,7 +2,13 @@
 
 **简体中文** · [English](README.en.md)
 
-用 Agent 按页研读《李大霄投资战略》（第三版）。从投资问题出发，检索相关章节、核对扫描页，再用可检验的条件审视书中的观点。
+**看李大霄最新直播文字稿，也能回到书里查原文。** 让 AI 整理直播要点、对比一周内的观点变化，或按印刷页码研读《李大霄投资战略》（第三版）。
+
+**[下载最新版 ZIP](https://github.com/Fzufixer/lidaxiao-investment-lab/raw/refs/heads/main/lidaxiao-investment-lab.zip)** · [直播用法](#每日直播) · [查书快速开始](#快速开始)
+
+![README 浏览计数](https://hits.sh/github.com/Fzufixer/lidaxiao-investment-lab.svg?label=README%20hits)
+
+如果这个工具帮你少翻了几篇直播稿，欢迎点右上角的 ⭐ **Star**，方便下次找回来，也让我知道这功能值得继续维护。
 
 ## 功能
 
@@ -14,11 +20,9 @@
 | 检查当下适用性 | 提取书中原则，并用有日期的一手资料检验支持与反对证据 |
 | 测算与复盘 | 测算杠杆、回撤和换手成本，在仓库外追加个人决策日志 |
 
-## 每日直播与安装
+## 每日直播
 
 可直接问「整理李大霄最新直播，标出关键段落」「近七天对港股的观点变了吗」「把直播观点和书里的原则对照」。日报按需运行，未配置后台定时推送。
-
-**[下载新版安装包](https://github.com/Fzufixer/lidaxiao-investment-lab/raw/refs/heads/main/lidaxiao-investment-lab.zip)**，解压后即可使用，无需构建。
 
 已内置[大霄老师直播文字稿](https://qunyou.app.workbuddy.host/column.html?v=20261213214238&sharecode=Y5KPXFEVRP)，无需填写链接。可直接在仓库或解压后的目录运行，需 Python 3.9+ 和网络访问权限。可选用环境变量 `LIDAXIAO_COLUMN_URL` 或 `~/.config/lidaxiao-investment-lab/column.url` 覆盖默认链接。
 
@@ -32,7 +36,7 @@ python scripts/live.py --date 2026-12-14
 
 ## 快速开始
 
-解压新版安装包后，在 Codex 的仓库会话中打开 [SKILL.md](SKILL.md)，例如输入「按 SKILL.md 查找书中有关降低交易频率的观点，给出印刷页码和适用条件」。
+下载并解压安装包，无需构建。在 Codex 中打开解压后的目录，读取 [SKILL.md](SKILL.md)，例如输入「按 SKILL.md 查找书中有关降低交易频率的观点，给出印刷页码和适用条件」。
 
 也可以在解压后的目录直接运行以下命令。检索、测算和校验只使用 Python 3 标准库。渲染扫描页需要 PyMuPDF。
 
@@ -53,4 +57,4 @@ python scripts/book.py render 15 --out /tmp/lidaxiao-page-015.png
 - [references/](references/) 包含书籍导航、流程、计算口径和来源清单。
 - `assets/` 包含用于私下研读的扫描副本与逐页 OCR。
 
-查阅安装包内的 `references/calculations-and-journal.md`可获取测算输入示例与日志命令。书内历史观点的适用性取决于当时的标的、时间和证据。扫描件及 OCR 供私下研读，请保留在私有访问范围内。
+查阅安装包内的 `references/calculations-and-journal.md` 可获取测算输入示例与日志命令。书内历史观点的适用性取决于当时的标的、时间和证据。扫描件及 OCR 供私下研读，请保留在私有访问范围内。
