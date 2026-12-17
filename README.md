@@ -4,7 +4,9 @@
 
 **看李大霄最新直播文字稿，也能回到书里查原文。** 让 AI 整理直播要点、对比一周内的观点变化，或按印刷页码研读《李大霄投资战略》（第三版）。
 
-**[下载最新版 ZIP](https://github.com/Fzufixer/lidaxiao-investment-lab/raw/refs/heads/main/lidaxiao-investment-lab.zip)** · [直播用法](#每日直播) · [查书快速开始](#快速开始)
+**[下载最新版 ZIP](https://github.com/Fzufixer/lidaxiao-investment-lab/releases/latest/download/lidaxiao-investment-lab.zip)** · [版本与更新日志](https://github.com/Fzufixer/lidaxiao-investment-lab/releases) · [直播用法](#每日直播) · [查书快速开始](#快速开始)
+
+安装包包含 Skill、脚本、书籍扫描和逐页 OCR。下载时请选择 Release 的 **Assets** 中的 `lidaxiao-investment-lab.zip`，不要选 GitHub 自动生成的源码包。[原安装包备用链接](https://github.com/Fzufixer/lidaxiao-investment-lab/raw/refs/heads/main/lidaxiao-investment-lab.zip)仍可用。
 
 ![README 浏览计数](https://hits.sh/github.com/Fzufixer/lidaxiao-investment-lab.svg?label=README%20hits)
 
